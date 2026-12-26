@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Si usas esta aplicación, cítala así."
+type: software
+title: "TitulacIA: De los datos a la defensa del trabajo de titulación"
+version: 1.0.0
+date-released: "2026-12-27"
+license: MIT
+doi: "10.5281/zenodo.25671134"
+url: "https://fborrasumh.github.io/titulacia/"
+repository-code: "https://github.com/fborrasumh/titulacia"
+authors:
+  - family-names: "Alarcón Dalgo"
+    given-names: "Carmen María"
+    orcid: "https://orcid.org/0000-0003-3241-0453"
+    affiliation: "Pontificia Universidad Católica del Ecuador"
+  - family-names: "Borrás Rocher"
+    given-names: "Fernando"
+    orcid: "https://orcid.org/0000-0002-5519-4573"
+    affiliation: "Universidad Miguel Hernández de Elche"

@@ -1,0 +1,72 @@
+{
+  "slug": "titulacia",
+  "name": "TitulacIA",
+  "tagline": "De los datos a la defensa del trabajo de titulación",
+  "eyebrow": "Trabajo de Titulación · Maestría en Gestión del Cuidado",
+  "h1": "De tus datos a una conclusión *que puedas defender*",
+  "lede": "Revisa y analiza tus datos sin que salgan del navegador, une cada objetivo con su resultado y su conclusión, y llega a la defensa sabiendo qué te pueden preguntar.",
+  "description": "Revisa y analiza tus datos sin que salgan del navegador, une cada objetivo con su resultado y su conclusión, y llega a la defensa sabiendo qué te pueden preguntar.",
+  "logo_icon": "chart",
+  "ia": true,
+  "lang": "es",
+  "langs": [
+    "es",
+    "en",
+    "pt"
+  ],
+  "i18n": {
+    "en": {
+      "title": "TitulacIA · From the data to the dissertation defence",
+      "eyebrow": "Dissertation · Master’s in Care Management",
+      "h1": "From your data to a conclusion *you can defend*",
+      "lede": "Check and analyse your data without them leaving the browser, link each objective to its result and its conclusion, and reach the defence knowing what you may be asked."
+    },
+    "pt": {
+      "title": "TitulacIA · Dos dados à defesa do trabalho",
+      "eyebrow": "Trabalho de Titulação · Mestrado em Gestão do Cuidado",
+      "h1": "Dos seus dados a uma conclusão *que possa defender*",
+      "lede": "Reveja e analise os seus dados sem que saiam do navegador, una cada objetivo ao seu resultado e à sua conclusão, e chegue à defesa sabendo o que lhe podem perguntar."
+    }
+  },
+  "authors": [
+    {
+      "name": "Carmen María Alarcón Dalgo",
+      "given": "Carmen María",
+      "family": "Alarcón Dalgo",
+      "orcid": "0000-0003-3241-0453",
+      "affiliation": "Pontificia Universidad Católica del Ecuador",
+      "initials": "CA"
+    },
+    {
+      "name": "Fernando Borrás Rocher",
+      "given": "Fernando",
+      "family": "Borrás Rocher",
+      "orcid": "0000-0002-5519-4573",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "initials": "FB"
+    }
+  ],
+  "idea_credit": "A partir del sílabo de Trabajo de Titulación (Seminario de Titulación II) de la Maestría en Gestión del Cuidado con mención en Unidades de Emergencia y Unidades de Cuidados Intensivos.",
+  "modules": [
+    "00-utils",
+    "10-persist",
+    "20-providers",
+    "30-verify",
+    "40-extract",
+    "60-nav",
+    "65-i18n",
+    "70-report"
+  ],
+  "app_js": [
+    "curriculum.js",
+    "nucleo.js",
+    "stats.js",
+    "comun.js",
+    "ejemplo.js",
+    "app.js"
+  ],
+  "connect_extra": [
+    "https://api.crossref.org"
+  ],
+  "version": "1.0.0"
+}
